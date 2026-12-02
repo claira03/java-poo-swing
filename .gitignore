@@ -1,0 +1,18 @@
+# Fichiers compilés et générés
+*.class
+*.ser
+*.zip
+bin/
+
+# Corrigés, examens et exemples fournis par l'enseignant (non publiés)
+Solutions/
+solutions/
+test1/
+exemples/
+helloworld/
+
+# Fichiers du package par défaut (doublons) et divers
+/*.java
+/TrierDesLivres
+*.cpp
+.metadata/
