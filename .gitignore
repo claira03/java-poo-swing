@@ -16,3 +16,7 @@ helloworld/
 /TrierDesLivres
 *.cpp
 .metadata/
+
+# Corriges et tests (a publier seulement sur decision)
+*SOL.java
+test2/
